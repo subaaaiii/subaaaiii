@@ -77,7 +77,8 @@
 
 Go • React • Redis • Docker • Tanstack query
 
-🔗 https://github.com/subaaaiii/BNSP2
+🔗 https://github.com/subaaaiii/subgame-server
+🔗 https://github.com/subaaaiii/subgame-client
 
 ---
 
